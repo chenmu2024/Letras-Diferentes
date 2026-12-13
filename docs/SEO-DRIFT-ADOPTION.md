@@ -1,0 +1,3 @@
+# Shared SEO Drift adoption
+
+Reuse the existing production build and 14-route specialist validation. The shared static audit scans dist offline; findings and comparator failure are advisory and never change the existing build or specialist checks. No extra network calls, schedule, dependencies or production release policy. Retain actual evidence before reviewing a zero-error baseline; known warnings remain visible. Static HTML does not prove deployed HTTP, JavaScript rendering or indexation. Original shared tools copied verbatim: audit blob 2c82bfcc8f7aae5fb52076f455874b04b3b45791, comparator blob c3f0305f0f68032219d16366d10373f8d3d65ca0.
