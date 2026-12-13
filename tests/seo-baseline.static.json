@@ -1,0 +1,371 @@
+{
+  "kind": "seo-static",
+  "base_url": "https://letradiferentes.org",
+  "pages_scanned": 15,
+  "summary": {
+    "error": 0,
+    "warning": 3,
+    "info": 1
+  },
+  "scope": "Reviewed core-field projection of actual built HTML audit; 14 content routes and one intentionally noindex 404 template; warnings retained in original artifact. No live HTTP or indexation claim. Title, description, H1 text and schema fingerprint omitted.",
+  "provenance": {
+    "source_run": 49096179493,
+    "artifact_id": 16668323043,
+    "entry": "seo-static.json",
+    "source_sha256": "38e8c4c7687054ccba5d529a8853c5e67ffb0fd525c26e728eceb63c62fd4094",
+    "source_git_blob": "c32c6d5f5bee07922e5c9dbfd863e167d738f40b",
+    "workflow_checkout_commit": "cb10a8c027032e20b124c6833f7c96f30415a709",
+    "workflow_conclusion": "success"
+  },
+  "pages": [
+    {
+      "route": "/404.html",
+      "canonical": [],
+      "robots_meta": [
+        "noindex,follow"
+      ],
+      "html_lang": "pt-BR",
+      "schema_count": 0,
+      "sitemap_listed": false,
+      "in_site_links": 6,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/contato/",
+      "canonical": [
+        "https://letradiferentes.org/contato/"
+      ],
+      "robots_meta": [
+        "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"
+      ],
+      "html_lang": "pt-BR",
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 3,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "pt",
+          "href": "https://letradiferentes.org/contato/"
+        },
+        {
+          "code": "x-default",
+          "href": "https://letradiferentes.org/contato/"
+        }
+      ]
+    },
+    {
+      "route": "/ff-nicks/",
+      "canonical": [
+        "https://letradiferentes.org/ff-nicks/"
+      ],
+      "robots_meta": [
+        "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"
+      ],
+      "html_lang": "pt-BR",
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 5,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "pt",
+          "href": "https://letradiferentes.org/ff-nicks/"
+        },
+        {
+          "code": "x-default",
+          "href": "https://letradiferentes.org/ff-nicks/"
+        }
+      ]
+    },
+    {
+      "route": "/grafite/",
+      "canonical": [
+        "https://letradiferentes.org/grafite/"
+      ],
+      "robots_meta": [
+        "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"
+      ],
+      "html_lang": "pt-BR",
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 5,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "pt",
+          "href": "https://letradiferentes.org/grafite/"
+        },
+        {
+          "code": "x-default",
+          "href": "https://letradiferentes.org/grafite/"
+        }
+      ]
+    },
+    {
+      "route": "/",
+      "canonical": [
+        "https://letradiferentes.org/"
+      ],
+      "robots_meta": [
+        "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"
+      ],
+      "html_lang": "pt-BR",
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 7,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "pt",
+          "href": "https://letradiferentes.org/"
+        },
+        {
+          "code": "x-default",
+          "href": "https://letradiferentes.org/"
+        }
+      ]
+    },
+    {
+      "route": "/libras/",
+      "canonical": [
+        "https://letradiferentes.org/libras/"
+      ],
+      "robots_meta": [
+        "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"
+      ],
+      "html_lang": "pt-BR",
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 5,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "pt",
+          "href": "https://letradiferentes.org/libras/"
+        },
+        {
+          "code": "x-default",
+          "href": "https://letradiferentes.org/libras/"
+        }
+      ]
+    },
+    {
+      "route": "/maiusculas/",
+      "canonical": [
+        "https://letradiferentes.org/maiusculas/"
+      ],
+      "robots_meta": [
+        "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"
+      ],
+      "html_lang": "pt-BR",
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 5,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "pt",
+          "href": "https://letradiferentes.org/maiusculas/"
+        },
+        {
+          "code": "x-default",
+          "href": "https://letradiferentes.org/maiusculas/"
+        }
+      ]
+    },
+    {
+      "route": "/moldes/",
+      "canonical": [
+        "https://letradiferentes.org/moldes/"
+      ],
+      "robots_meta": [
+        "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"
+      ],
+      "html_lang": "pt-BR",
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 5,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "pt",
+          "href": "https://letradiferentes.org/moldes/"
+        },
+        {
+          "code": "x-default",
+          "href": "https://letradiferentes.org/moldes/"
+        }
+      ]
+    },
+    {
+      "route": "/pequenas/",
+      "canonical": [
+        "https://letradiferentes.org/pequenas/"
+      ],
+      "robots_meta": [
+        "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"
+      ],
+      "html_lang": "pt-BR",
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 5,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "pt",
+          "href": "https://letradiferentes.org/pequenas/"
+        },
+        {
+          "code": "x-default",
+          "href": "https://letradiferentes.org/pequenas/"
+        }
+      ]
+    },
+    {
+      "route": "/privacidade/",
+      "canonical": [
+        "https://letradiferentes.org/privacidade/"
+      ],
+      "robots_meta": [
+        "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"
+      ],
+      "html_lang": "pt-BR",
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 3,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "pt",
+          "href": "https://letradiferentes.org/privacidade/"
+        },
+        {
+          "code": "x-default",
+          "href": "https://letradiferentes.org/privacidade/"
+        }
+      ]
+    },
+    {
+      "route": "/sobre/",
+      "canonical": [
+        "https://letradiferentes.org/sobre/"
+      ],
+      "robots_meta": [
+        "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"
+      ],
+      "html_lang": "pt-BR",
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 3,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "pt",
+          "href": "https://letradiferentes.org/sobre/"
+        },
+        {
+          "code": "x-default",
+          "href": "https://letradiferentes.org/sobre/"
+        }
+      ]
+    },
+    {
+      "route": "/stop-respostas/",
+      "canonical": [
+        "https://letradiferentes.org/stop-respostas/"
+      ],
+      "robots_meta": [
+        "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"
+      ],
+      "html_lang": "pt-BR",
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 5,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "pt",
+          "href": "https://letradiferentes.org/stop-respostas/"
+        },
+        {
+          "code": "x-default",
+          "href": "https://letradiferentes.org/stop-respostas/"
+        }
+      ]
+    },
+    {
+      "route": "/tatuagem/",
+      "canonical": [
+        "https://letradiferentes.org/tatuagem/"
+      ],
+      "robots_meta": [
+        "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"
+      ],
+      "html_lang": "pt-BR",
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 5,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "pt",
+          "href": "https://letradiferentes.org/tatuagem/"
+        },
+        {
+          "code": "x-default",
+          "href": "https://letradiferentes.org/tatuagem/"
+        }
+      ]
+    },
+    {
+      "route": "/termo-helper/",
+      "canonical": [
+        "https://letradiferentes.org/termo-helper/"
+      ],
+      "robots_meta": [
+        "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"
+      ],
+      "html_lang": "pt-BR",
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 5,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "pt",
+          "href": "https://letradiferentes.org/termo-helper/"
+        },
+        {
+          "code": "x-default",
+          "href": "https://letradiferentes.org/termo-helper/"
+        }
+      ]
+    },
+    {
+      "route": "/termos/",
+      "canonical": [
+        "https://letradiferentes.org/termos/"
+      ],
+      "robots_meta": [
+        "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"
+      ],
+      "html_lang": "pt-BR",
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 3,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "pt",
+          "href": "https://letradiferentes.org/termos/"
+        },
+        {
+          "code": "x-default",
+          "href": "https://letradiferentes.org/termos/"
+        }
+      ]
+    }
+  ]
+}
